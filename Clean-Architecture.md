@@ -9,4 +9,4 @@ Here's the basic architecture of this microservice template:
 * Single responsibility of each layer
 
 
-![cqrs-clean](docs/cqrs-clean.png)
+![cqrs-clean](https://github.com/fals/cqrs-clean-eventual-consistency/tree/master/docs/cqrs-clean.png)
