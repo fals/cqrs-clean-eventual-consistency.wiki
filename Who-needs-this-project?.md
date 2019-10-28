@@ -1,4 +1,4 @@
-If you have as requirement having one or multiple of these items below, this is a good starting point for your microservice.
+If you have as requirement one or multiple of these items below, this is a good starting point for your microservice.
 
 ## :books: DDD
 
