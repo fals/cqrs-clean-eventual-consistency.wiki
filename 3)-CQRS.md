@@ -21,3 +21,9 @@ The fallowing image contains the basic interaction between components in the **Q
 
 
 ![](https://github.com/fals/cqrs-clean-eventual-consistency/blob/master/docs/get_card_list_interaction.png)
+
+## :envelope: Message Broker
+
+Given the physical isolation of data stores, **Command Stack** and **Query Stack** must communicate to synchronize data. This is done here using a Message Broker.
+
+![](https://github.com/fals/cqrs-clean-eventual-consistency/blob/master/docs/sync_write_read.jpg)
