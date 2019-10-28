@@ -1,5 +1,9 @@
 If you have as requirement having one or multiple of these requirements below, this is a good starting point for your microservice.
 
+## :books: DDD
+
+This example contains a simplified Domain Model, with entities, aggregate roots, value objects and events, which are essential to synchronize the writing with reading database.
+
 ## :heavy_check_mark: TDD
 
 The project contains a well-defined IoC structure that allow you unit test almost every part of this service template, besides technology dependencies.
